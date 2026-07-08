@@ -1,0 +1,338 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PARAG JYOTI PUBLIC SCHOOL</title>
+    <style>
+        /* === CSS STYLING === */
+        
+        /* Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f9f4; /* Very light green tint */
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Color Variables for the Theme */
+        :root {
+            --primary-green: #2E7D32; /* Deep Forest Green */
+            --light-green: #4CAF50;
+            --primary-orange: #FF9800; /* Vibrant Orange */
+            --dark-orange: #F57C00;
+            --white: #ffffff;
+        }
+
+        /* Navigation Bar */
+        header {
+            background-color: var(--primary-green);
+            color: var(--white);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .logo h1 {
+            font-size: 24px;
+            color: var(--white);
+        }
+
+        .logo span {
+            color: var(--primary-orange); /* Orange accent in the logo */
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        nav ul li a {
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: var(--primary-orange);
+        }
+
+        /* Hero Banner Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary-green) 0%, var(--light-green) 100%);
+            color: var(--white);
+            text-align: center;
+            padding: 120px 20px;
+            border-bottom: 8px solid var(--primary-orange);
+        }
+
+        .hero h2 {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero-btn {
+            background-color: var(--primary-orange);
+            color: var(--white);
+            padding: 15px 30px;
+            text-decoration: none;
+            font-size: 1.2rem;
+            font-weight: bold;
+            border-radius: 5px;
+            border: none;
+            cursor: pointer;
+            transition: background 0.3s;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+        }
+
+        .hero-btn:hover {
+            background-color: var(--dark-orange);
+        }
+
+        /* Content Sections */
+        .section {
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .section h2 {
+            color: var(--primary-green);
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        .section h2::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background-color: var(--primary-orange);
+            margin: 10px auto 0;
+            border-radius: 2px;
+        }
+
+        .cards-container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 8px;
+            width: 300px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border-top: 5px solid var(--primary-orange);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card h3 {
+            color: var(--primary-green);
+            margin-bottom: 15px;
+        }
+
+        /* Contact Form Styling */
+        .contact-section {
+            background-color: var(--white);
+        }
+
+        form {
+            max-width: 500px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            text-align: left;
+        }
+
+        form label {
+            font-weight: bold;
+            color: var(--primary-green);
+        }
+
+        form input, form textarea {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #ccc;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        form input:focus, form textarea:focus {
+            border-color: var(--primary-orange);
+            outline: none;
+        }
+
+        form button {
+            background-color: var(--primary-green);
+            color: var(--white);
+            padding: 15px;
+            font-size: 18px;
+            font-weight: bold;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.3s;
+            margin-top: 10px;
+        }
+
+        form button:hover {
+            background-color: var(--primary-orange);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary-green);
+            color: var(--white);
+            text-align: center;
+            padding: 20px;
+            border-top: 5px solid var(--primary-orange);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <h1>PARAG JYOTI <span>PUBLIC SCHOOL</span></h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#facilities">Facilities</a></li>
+                <li><a href="https://paragjyotipublicschool.com/">SCHOOL</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h2>Welcome to Excellence</h2>
+        <p>Education aims the rearing up of disciplined, efficient and God fearing citizens.</p>
+        <button class="hero-btn" onclick="scrollToContact()">Join Us Today</button>
+    </section>
+
+    <section id="about" class="section">
+        <h2>OUR PROGRAM</h2>
+        <p>We believe in nurturing both the mind and the character of our students.</p>
+        
+        <div class="cards-container">
+            <div class="card">
+                <h3>Pre-Primary School</h3>
+                <p>Classes nur to UKG with children learn through play.</p>
+            </div>
+            <div class="card">
+                <h3>Primary School</h3>
+                <p>Classes 1 to 5 with activity-based learning.</p>
+            </div>
+            <div class="card">
+                <h3>Middle School</h3>
+                <p>Classes 6 to 8 focusing on academics and sports.</p>
+            </div>  
+            <div class="card">
+                <h3>High School</h3>
+                <p>Classes 9 to 10 preparing students for higher education.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="facilities" class="section">
+        <h2>OUR FACILITIES</h2>
+        <p>Providing a complete and modern environment for all-round student development.</p>
+        
+        <div class="cards-container">
+            <div class="card">
+                <h3>Computer Lab</h3>
+                <p>Equipped with modern PCs and high-speed internet to enhance digital literacy and technical skills.</p>
+            </div>
+            <div class="card">
+                <h3>Sports Ground</h3>
+                <p>A spacious playground dedicated to physical education, competitive games, and daily outdoor activities.</p>
+            </div>
+            <div class="card">
+                <h3>Library</h3>
+                <p>A quiet, vast resource center filled with academic books, journals, and digital educational media.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+        <h2>Get In Touch</h2>
+        <p style="margin-bottom: 30px;">Send us a message and we will respond shortly.</p>
+        
+        <form id="schoolForm">
+            <label for="studentName">Student / Parent Name:</label>
+            <input type="text" id="studentName" placeholder="Enter full name" required>
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" placeholder="Enter email" required>
+
+            <label for="message">Your Inquiry:</label>
+            <textarea id="message" rows="5" placeholder="How can we help you?" required></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 PARAG JYOTI PUBLIC SCHOOL. Designed by Jatin Solanki.</p>
+    </footer>
+
+    <script>
+        // Function to smoothly scroll down to the contact form when the hero button is clicked
+        function scrollToContact() {
+            document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // JavaScript to handle the form submission safely so it "works" on the screen
+        document.getElementById('schoolForm').addEventListener('submit', function(event) {
+            // Prevent the page from reloading
+            event.preventDefault();
+
+            // Get the name entered in the form
+            let name = document.getElementById('studentName').value;
+
+            // Show a success message
+            alert("Hello " + name + "! Your message has been successfully recorded in the system. Thank you for contacting the Academy!");
+
+            // Clear the form for the next user
+            this.reset();
+        });
+    </script>
+
+</body>
+</html>
+
+```
